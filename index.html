@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📚 جدول مواعيد عادل</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- الخلفية المتحركة -->
+    <div class="animated-bg">
+        <div class="gradient-circle"></div>
+        <div class="gradient-circle"></div>
+        <div class="gradient-circle"></div>
+    </div>
+
+    <!-- الجسيمات المتحركة -->
+    <div id="particles"></div>
+
+    <div class="container">
+        <!-- الهيدر مع الصورة الشخصية -->
+        <header class="fade-in">
+            <h1 class="glow-text">📋 جدول مواعيد الطالب عادل الشوفي</h1>
+            <div class="profile-section">
+                <div class="profile-placeholder">
+                    <!-- ضع صورتك هنا في مجلد images باسم profile.jpg -->
+                    <img src="photo.jpg" alt="صورتي" class="profile-image" 
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="profile-icon" style="display: none;">
+                        <span>👤</span>
+                        <p>صورتك هنا</p>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- جدول مواعيد الدراسة -->
+        <section class="schedule-section">
+            <h2 class="section-title pulse">🗓️ جدول الدروس</h2>
+            <div class="schedule-grid">
+                <!-- الاحد -->
+                <div class="day-card slide-in">
+                    <div class="day-header">
+                        <span class="day-name">الأحد</span>
+                        <span class="day-icon">☀️</span>
+                    </div>
+                    <div class="lesson-info">
+                        <p class="no-lesson">لا يوجد دروس</p>
+                        <p class="future-possible">⚠️ احتمال وجود كيمياء مستقبلاً</p>
+                    </div>
+                    <div class="card-shine"></div>
+                </div>
+
+                <!-- الاثنين -->
+                <div class="day-card slide-in">
+                    <div class="day-header">
+                        <span class="day-name">الإثنين</span>
+                        <span class="day-icon">⚡</span>
+                    </div>
+                    <div class="lesson-info">
+                        <span class="lesson-badge physics">فيزياء</span>
+                        <p class="lesson-time">🕒 8:00 - 10:00 مساءً</p>
+                    </div>
+                    <div class="card-shine"></div>
+                </div>
+
+                <!-- الثلاثاء -->
+                <div class="day-card slide-in">
+                    <div class="day-header">
+                        <span class="day-name">الثلاثاء</span>
+                        <span class="day-icon">🔬</span>
+                    </div>
+                    <div class="lesson-info">
+                        <p class="no-lesson">لا يوجد دروس</p>
+                        <p class="future-possible">⚠️ احتمال وجود كيمياء مستقبلاً</p>
+                    </div>
+                    <div class="card-shine"></div>
+                </div>
+
+                <!-- الاربعاء -->
+                <div class="day-card slide-in">
+                    <div class="day-header">
+                        <span class="day-name">الأربعاء</span>
+                        <span class="day-icon">📐</span>
+                    </div>
+                    <div class="lesson-info">
+                        <span class="lesson-badge math">رياضيات</span>
+                        <p class="variable-time">⏰ وقت متغير</p>
+                    </div>
+                    <div class="card-shine"></div>
+                </div>
+
+                <!-- الخميس -->
+                <div class="day-card slide-in">
+                    <div class="day-header">
+                        <span class="day-name">الخميس</span>
+                        <span class="day-icon">🧪</span>
+                    </div>
+                    <div class="lesson-info">
+                        <p class="no-lesson">لا يوجد دروس</p>
+                        <p class="future-possible">⚠️ احتمال وجود كيمياء مستقبلاً</p>
+                    </div>
+                    <div class="card-shine"></div>
+                </div>
+
+                <!-- الجمعة -->
+                <div class="day-card slide-in">
+                    <div class="day-header">
+                        <span class="day-name">الجمعة</span>
+                        <span class="day-icon">📊</span>
+                    </div>
+                    <div class="lesson-info">
+                        <span class="lesson-badge math">رياضيات</span>
+                        <p class="variable-time">⏰ وقت متغير</p>
+                    </div>
+                    <div class="card-shine"></div>
+                </div>
+
+                <!-- السبت -->
+                <div class="day-card slide-in">
+                    <div class="day-header">
+                        <span class="day-name">السبت</span>
+                        <span class="day-icon">🌍</span>
+                    </div>
+                    <div class="lesson-info">
+                        <span class="lesson-badge english">انكليزي</span>
+                        <p class="lesson-time temporary">🕒 10:00 - 11:00 صباحاً</p>
+                        <span class="temporary-badge">⏳ مؤقت</span>
+                    </div>
+                    <div class="card-shine"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم النوم والاستيقاظ -->
+        <section class="sleep-section">
+            <h2 class="section-title pulse">😴 مواعيد النوم والاستيقاظ</h2>
+            <div class="sleep-grid">
+                <div class="sleep-card bounce-in">
+                    <div class="sleep-icon">🌙</div>
+                    <h3>وقت النوم</h3>
+                    <div class="sleep-time">
+                        <span class="time-main">11:00 مساءً</span>
+                        <span class="time-variable">أو 11:30 مساءً</span>
+                    </div>
+                    <div class="sleep-progress"></div>
+                </div>
+
+                <div class="sleep-card bounce-in">
+                    <div class="sleep-icon">☀️</div>
+                    <h3>وقت الاستيقاظ</h3>
+                    <div class="sleep-time">
+                        <span class="time-main">6:00 صباحاً</span>
+                        <span class="time-variable">أو 5:30 صباحاً</span>
+                    </div>
+                    <div class="wake-progress"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- فوتر الموقع -->
+        <footer class="footer">
+            <div class="footer-content">
+                <p class="wish-text">✨مع امنياتي بحذف الوحدات الاخيرة من المنهاج✨</p>
+                <div class="stars"></div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>v
